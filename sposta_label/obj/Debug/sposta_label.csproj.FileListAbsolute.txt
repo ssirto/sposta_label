@@ -1,0 +1,11 @@
+C:\Users\sirtoli.20049\source\repos\sposta_label\sposta_label\bin\Debug\sposta_label.exe.config
+C:\Users\sirtoli.20049\source\repos\sposta_label\sposta_label\bin\Debug\sposta_label.exe
+C:\Users\sirtoli.20049\source\repos\sposta_label\sposta_label\bin\Debug\sposta_label.pdb
+C:\Users\sirtoli.20049\source\repos\sposta_label\sposta_label\obj\Debug\sposta_label.csproj.AssemblyReference.cache
+C:\Users\sirtoli.20049\source\repos\sposta_label\sposta_label\obj\Debug\sposta_label.csproj.SuggestedBindingRedirects.cache
+C:\Users\sirtoli.20049\source\repos\sposta_label\sposta_label\obj\Debug\sposta_label.Form1.resources
+C:\Users\sirtoli.20049\source\repos\sposta_label\sposta_label\obj\Debug\sposta_label.Properties.Resources.resources
+C:\Users\sirtoli.20049\source\repos\sposta_label\sposta_label\obj\Debug\sposta_label.csproj.GenerateResource.cache
+C:\Users\sirtoli.20049\source\repos\sposta_label\sposta_label\obj\Debug\sposta_label.csproj.CoreCompileInputs.cache
+C:\Users\sirtoli.20049\source\repos\sposta_label\sposta_label\obj\Debug\sposta_label.exe
+C:\Users\sirtoli.20049\source\repos\sposta_label\sposta_label\obj\Debug\sposta_label.pdb
